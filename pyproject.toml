@@ -6,16 +6,16 @@ readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [
     "fastapi>=0.136.3",
+    "faster-whisper>=1.2.1",
+    "huggingface-hub>=1.16.4",
     "pydantic>=2.13.4",
     "pydantic-settings>=2.14.1",
+    "python-multipart>=0.0.29",
     "uvicorn>=0.48.0",
 ]
 
 [dependency-groups]
-dev = [
-    "ruff>=0.12.7",
-    "pytest>=9.0.2",
-]
+dev = ["ruff>=0.12.7", "pytest>=9.0.2"]
 
 # ================================= RUFF
 [tool.ruff]
@@ -69,8 +69,3 @@ section-order = [
 quote-style = "double"
 indent-style = "space"
 line-ending = "auto"
-
-[tool.pyright]
-include = ["src"]
-pythonVersion = "3.13"
-typeCheckingMode = "strict"

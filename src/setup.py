@@ -4,8 +4,8 @@ import uvicorn
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 
-from src.api.router import api_router
 from src.api.events.lifespan import lifespan
+from src.api.router import api_router
 from src.core.config._global import config
 
 

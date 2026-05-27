@@ -3,8 +3,10 @@
 from fastapi import APIRouter
 
 from .endpoints.healthcheck import router as healthcheck_router
+from .endpoints.voice import router as voice_router
 
 api_router = APIRouter(prefix="/api/v1")
 api_router.include_router(healthcheck_router)
+api_router.include_router(voice_router)
 
 __all__ = ("api_router",)

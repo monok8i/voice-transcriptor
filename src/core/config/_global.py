@@ -8,6 +8,7 @@ instance.
 from functools import cached_property
 
 from src.api.config import Config as APIConfig
+from src.infra.trmodel.config import Config as TRModelConfig
 
 
 class Config:
@@ -24,7 +25,16 @@ class Config:
         Returns:
             API configuration object.
         """
-        return APIConfig()  # type: ignore
+        return APIConfig()
+
+    @cached_property
+    def trmodel(self) -> TRModelConfig:
+        """Return the configuration used for the transcription model.
+
+        Returns:
+            Transcription model configuration object.
+        """
+        return TRModelConfig()
 
 
 config = Config()
